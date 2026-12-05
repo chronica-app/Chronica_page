@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Privacy Policy — Chronica</title>
+<meta name="description" content="Chronica’s privacy policy: how the pain diary app processes your health data, where it is stored and what rights you have." />
+<link rel="canonical" href="https://www.chronica-app.com/en/privacy" />
+<link rel="alternate" hreflang="de" href="https://www.chronica-app.com/datenschutz" />
+<link rel="alternate" hreflang="en" href="https://www.chronica-app.com/en/privacy" />
+<link rel="alternate" hreflang="x-default" href="https://www.chronica-app.com/datenschutz" />
+<meta name="theme-color" content="#f9fafb" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Chronica" />
+<meta property="og:locale" content="en_GB" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:url" content="https://www.chronica-app.com/en/privacy" />
+<meta property="og:title" content="Privacy Policy — Chronica" />
+<meta property="og:image" content="https://www.chronica-app.com/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="/logo.svg" type="image/svg+xml" />
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<style>
+  :root {
+    --bg: #f9fafb;
+    --card: #ffffff;
+    --text: #1f2937;
+    --text-2: #374151;
+    --text-3: #6b7280;
+    --text-4: #9ca3af;
+    --border: #e5e7eb;
+    --border-light: #f3f4f6;
+    --accent: #ef4444;
+    --accent-600: #dc2626;
+    --accent-100: #fee2e2;
+    --accent-50: #fef2f2;
+    --radius-card: 16px;
+    --radius-btn: 12px;
+    --shadow-card: 0 1px 2px rgba(17,24,39,.04), 0 8px 24px rgba(17,24,39,.04);
+    --max: 1200px;
+    --pad: 24px;
+    --font: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, "Segoe UI", Roboto, sans-serif;
+  }
+  html[data-theme="dark"] {
+    --bg: #000000;
+    --card: #111111;
+    --text: #ffffff;
+    --text-2: #e5e7eb;
+    --text-3: #9ca3af;
+    --text-4: #6b7280;
+    --border: #222222;
+    --border-light: #1a1a1a;
+    --accent-50: #1a0808;
+    --accent-100: #2a0d0d;
+    --shadow-card: 0 1px 2px rgba(0,0,0,.5), 0 8px 24px rgba(0,0,0,.3);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--font); -webkit-font-smoothing: antialiased; }
+  body { font-size: 16px; line-height: 1.6; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  img, svg { display: block; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
+
+  /* NAV */
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    backdrop-filter: saturate(180%) blur(12px);
+    background: color-mix(in oklab, var(--bg) 80%, transparent);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .logo {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-weight: 700; font-size: 17px; letter-spacing: -0.01em;
+    text-decoration: none; color: inherit;
+  }
+  .logo-mark { width: 28px; height: 28px; border-radius: 8px; display: block; }
+  .nav-links { display: flex; gap: 28px; font-size: 14px; color: var(--text-3); }
+  .nav-links a { text-decoration: none; color: var(--text-3); }
+  .nav-links a:hover { color: var(--text); }
+  .nav-cta {
+    display: inline-flex; align-items: center;
+    padding: 9px 16px; border-radius: var(--radius-btn);
+    background: var(--accent); color: white; text-decoration: none;
+    font-size: 14px; font-weight: 600;
+    transition: background 120ms ease;
+  }
+  .nav-cta:hover { background: var(--accent-600); text-decoration: none; }
+  @media (max-width: 760px) { .nav-links { display: none; } }
+
+  /* PAGE HEADER */
+  .page-header {
+    padding: 64px 0 48px;
+    border-bottom: 1px solid var(--border);
+  }
+  .page-header .breadcrumb {
+    font-size: 13px; color: var(--text-3); margin-bottom: 16px;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .page-header .breadcrumb a { color: var(--text-3); text-decoration: none; }
+  .page-header .breadcrumb a:hover { color: var(--text); }
+  .page-header h1 {
+    margin: 0 0 8px;
+    font-size: clamp(28px, 3.5vw, 44px);
+    font-weight: 700; letter-spacing: -0.025em;
+  }
+  .page-header .meta { font-size: 13px; color: var(--text-4); }
+
+  /* CONTENT */
+  .legal-content {
+    max-width: 720px;
+    padding: 56px 0 96px;
+  }
+  .legal-content h2 {
+    font-size: 20px; font-weight: 700;
+    letter-spacing: -0.015em;
+    margin: 48px 0 12px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+    color: var(--text);
+  }
+  .legal-content h2:first-child { margin-top: 0; border-top: none; padding-top: 0; }
+  .legal-content p { color: var(--text-2); margin: 0 0 14px; font-size: 15px; }
+  .legal-content ul {
+    margin: 0 0 14px; padding-left: 0;
+    list-style: none;
+    display: grid; gap: 6px;
+  }
+  .legal-content ul li {
+    font-size: 15px; color: var(--text-2);
+    display: flex; gap: 10px; align-items: baseline;
+  }
+  .legal-content ul li::before {
+    content: "–";
+    color: var(--text-4);
+    flex-shrink: 0;
+  }
+  .legal-content a { color: var(--accent); }
+  .legal-content strong { color: var(--text); font-weight: 600; }
+
+  /* FOOTER */
+  footer { border-top: 1px solid var(--border); padding: 40px 0 56px; font-size: 13px; color: var(--text-3); }
+  .foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+  .foot-links { display: flex; gap: 20px; flex-wrap: wrap; }
+  .foot-links a { text-decoration: none; color: var(--text-3); }
+  .foot-links a:hover { color: var(--text); }
+
+  /* MOBILE */
+  @media (max-width: 760px) {
+    :root { --pad: 18px; }
+    html, body { overflow-x: hidden; }
+    .page-header { padding: 40px 0 28px; }
+    .legal-content { padding: 32px 0 56px; }
+    .legal-content h2 { margin: 32px 0 10px; }
+    footer { padding: 32px 0 40px; }
+    .foot { flex-direction: column; text-align: center; justify-content: center; gap: 20px; }
+    .foot-links { justify-content: center; gap: 16px 20px; }
+  }
+
+  /* Sprachumschalter DE | EN */
+  .nav-right { display: flex; align-items: center; gap: 16px; }
+  .lang { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--text-4); }
+  .lang a { color: var(--text-3); text-decoration: none; }
+  .lang a:hover { color: var(--text); text-decoration: none; }
+  .lang [aria-current] { color: var(--text); font-weight: 600; }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-inner">
+    <a href="/en" class="logo">
+      <img src="/logo.svg" class="logo-mark" alt="Chronica logo" width="28" height="28" />
+      <span>Chronica</span>
+    </a>
+    <div class="nav-links">
+      <a href="/en#features">Features</a>
+      <a href="/en#pricing">Pricing</a>
+      <a href="/en#privacy">Privacy</a>
+    </div>
+    <div class="nav-right">
+      <span class="lang"><a href="/datenschutz" hreflang="de" lang="de" aria-label="Deutsch">DE</a><span aria-hidden="true">|</span><span aria-current="true">EN</span></span>
+      <a class="nav-cta" href="/en#download">Get the app</a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+  <div class="page-header">
+    <div class="breadcrumb">
+      <a href="/en">Chronica</a>
+      <span>&rsaquo;</span>
+      <span>Privacy Policy</span>
+    </div>
+    <h1>Privacy Policy</h1>
+    <div class="meta">Last updated: 18 August 2026</div>
+  </div>
+
+  <div class="legal-content">
+
+    <!-- LEGAL BODY: to be replaced with the reviewed text from the app repo (src/config/*.en.ts) -->
+    <!-- LEGAL BODY START -->
+
+    <h2>In short</h2>
+    <ul>
+      <li>Nobody but you reads your entries.</li>
+      <li>Your data is stored on servers in the EU.</li>
+      <li>Usage analytics are optional and can be switched off at any time.</li>
+      <li>None of it goes to advertisers or insurance companies.</li>
+    </ul>
+
+    <h2>1. Controller</h2>
+    <p>
+      Emil Kirchhoff<br/>
+      Wickuhl 43<br/>
+      53797 Lohmar<br/>
+      Germany<br/>
+      Email: <a href="mailto:orga@chronica-app.com">orga@chronica-app.com</a>
+    </p>
+
+    <h2>2. What data we process</h2>
+    <p><strong>Login data</strong><br/>
+    When you sign up with email and password, we store your email address. It is used for signing in and for important messages about your account, such as resetting your password.</p>
+
+    <p><strong>Sign-in with Google or Apple</strong><br/>
+    If you use “Continue with Google” or “Sign in with Apple”, the respective provider sends us your email address and an identifier for your account there. We do not store a password in this case. With Apple you can hide your email address — we then only receive the relay address generated by Apple.</p>
+
+    <p><strong>Health data (Art. 9 GDPR)</strong><br/>
+    With your explicit consent, Chronica processes the following health data:</p>
+    <ul>
+      <li>Pain curves (hourly intensity values 0–10)</li>
+      <li>Pain location, type of pain, accompanying symptoms, possible triggers</li>
+      <li>Medication log</li>
+      <li>Daily overall pain score</li>
+    </ul>
+    <p>This data is your personal pain diary. We do not read your entries. Only if you consent to usage analytics do individual details from it feed into pseudonymous statistics (see “Usage analytics”).</p>
+
+    <p><strong>Information before registration</strong><br/>
+    The app is set up before you have an account. Until then, your selections and any first entry are stored only locally on your device and are only transferred when you register. If you stop before that, this information never leaves your device.</p>
+
+    <p><strong>Settings</strong><br/>
+    Category selection, individual options and theme are stored for personalisation.</p>
+
+    <p><strong>Technical metadata</strong><br/>
+    Session tokens and timestamps are generated automatically for the secure operation of the app.</p>
+
+    <p><strong>Subscription management</strong><br/>
+    We use RevenueCat to take out and manage subscriptions. A user identifier as well as purchase and device data are transmitted — no health data. Your payment details are processed exclusively by Apple or Google; we do not see them.</p>
+
+    <p><strong>Usage analytics (only with your consent)</strong><br/>
+    If you agree, we use Firebase Analytics (Google) to record how the app is used — for example, that an entry was saved, the statistics were opened or a doctor’s report was exported. The names of symptoms, triggers, medications and pain locations are <strong>not</strong> transmitted, only how many there are. The condition category you selected and the overall pain score of an entry (0–10) are sent along.</p>
+    <p>These events are not linked to your name, your email address or your account. They carry a randomly generated installation ID (app instance ID) by which your app installation remains recognisable — the data is therefore pseudonymous, not anonymous.</p>
+    <p>The sole purpose is to improve the app. Without your consent, no usage analytics take place; the app can be used in full. You can withdraw your consent at any time in the settings (Legal → “Send usage statistics”).</p>
+
+    <p><strong>Visiting this website</strong><br/>
+    This website is delivered purely statically. It sets no cookies, does not embed external fonts, scripts or analytics services and does not measure reach. When pages are accessed, your browser transmits technically necessary data to our host, which is processed there in server log files: IP address, date and time of access, page accessed, amount of data transferred, browser type and operating system and, where applicable, the previously visited page. This data serves solely the secure and stable operation of the website and is not combined with your Chronica account.</p>
+
+    <p><strong>Contacting us</strong><br/>
+    If you write to us by email, we process your information solely to handle your enquiry. Messages are deleted as soon as they are no longer needed and no statutory retention obligations apply.</p>
+
+    <h2>3. Legal bases</h2>
+    <ul>
+      <li>Email address, sign-in via Google or Apple, session tokens: Art. 6(1)(b) GDPR (performance of a contract)</li>
+      <li>Health data: Art. 9(2)(a) GDPR (explicit consent)</li>
+      <li>Subscription management: Art. 6(1)(b) GDPR (performance of a contract)</li>
+      <li>Technical metadata: Art. 6(1)(f) GDPR (legitimate interest in secure operation)</li>
+      <li>Server log files when visiting the website: Art. 6(1)(f) GDPR (legitimate interest in the secure and stable operation of the website)</li>
+      <li>Enquiries by email: Art. 6(1)(b) GDPR (pre-contractual measures) or Art. 6(1)(f) GDPR (legitimate interest in responding)</li>
+      <li>Usage analytics: Art. 6(1)(a) and Art. 9(2)(a) GDPR (voluntary consent) and § 25(1) TDDDG (German Telecommunications Digital Services Data Protection Act) for storing and reading the installation ID on your device</li>
+    </ul>
+
+    <h2>4. Storage period</h2>
+    <p>Your data is stored for as long as your account exists. If you delete your account (Settings → Account), all personal data is deleted immediately and irreversibly. Instructions — including how to do it by email without the app installed — can be found under <a href="/en/delete-account">Delete account</a>.</p>
+    <p>Usage analytics event data is stored by Google for a maximum of 14 months and then deleted automatically.</p>
+    <p>Purchase receipts are managed by Apple or Google; their statutory retention periods apply there.</p>
+    <p>We have no influence on how long server log files are kept; this depends on our host’s policies.</p>
+
+    <h2>5. Disclosure to third parties</h2>
+    <p><strong>Supabase (EU region)</strong><br/>
+    Supabase is used as a processor for database hosting and authentication. The data is processed in the EU. A data processing agreement under Art. 28 GDPR is in place. Supabase is legally based in Singapore; any transfers to third countries are based on standard contractual clauses (Art. 46(2)(c) GDPR).</p>
+
+    <p><strong>Vercel (hosting of this website)</strong><br/>
+    This website is hosted by Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, USA. The server log files described above are generated there when pages are accessed. Vercel is certified under the EU-US Data Privacy Framework; standard contractual clauses (Art. 46(2)(c) GDPR) apply in addition. Health data stored in the app is not transmitted to Vercel.</p>
+
+    <p><strong>Google and Apple (only when signing in via these services)</strong><br/>
+    If you sign in with Google or Apple, the respective provider learns that you use Chronica and sends us the account data mentioned above. The providers are Google Ireland Limited, Dublin, Ireland and Apple Distribution International Limited, Cork, Ireland. If you use email and password instead, this transfer does not take place.</p>
+
+    <p><strong>RevenueCat (only when taking out a subscription)</strong><br/>
+    The provider is RevenueCat, Inc., San Francisco, USA. RevenueCat’s data processing terms under Art. 28 GDPR apply; transfers to the USA are based on standard contractual clauses (Art. 46(2)(c) GDPR). User identifier, purchase status and device data are transmitted.</p>
+
+    <p><strong>Google Firebase Analytics (only with consent to usage analytics)</strong><br/>
+    The provider is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. A transfer to Google LLC in the USA is possible; this is based on the EU-US Data Privacy Framework and standard contractual clauses (Art. 46(2)(c) GDPR). A data processing agreement under Art. 28 GDPR (Google Data Processing Terms) is in place. The events described above, device and system information (model, operating system, language), an approximate location derived from the IP address and the installation ID are transmitted. Google does not store the IP address itself permanently.</p>
+
+    <p>Your health data is not passed on to advertisers, insurance companies or other third parties and is not sold. Usage analytics are not used for advertising purposes.</p>
+
+    <h2>6. Your rights</h2>
+    <p>You have the right at any time to:</p>
+    <ul>
+      <li><strong>Access</strong> your stored data (Art. 15)</li>
+      <li><strong>Rectification</strong> of inaccurate data (Art. 16)</li>
+      <li><strong>Erasure</strong> of your account and all data (Art. 17) — via Settings → Account or by email, see <a href="/en/delete-account">Delete account</a></li>
+      <li><strong>Restriction</strong> of processing (Art. 18)</li>
+      <li><strong>Data portability</strong> (Art. 20) — export as a PDF via Stats → at the very bottom “Export report”</li>
+      <li><strong>Objection</strong> (Art. 21)</li>
+    </ul>
+
+    <p><strong>Withdrawing your consent (Art. 7(3))</strong><br/>
+    You can withdraw your consent to usage analytics yourself at any time via Settings → Legal → “Send usage statistics”.</p>
+    <p>You withdraw your consent to the processing of your health data by deleting your account (Settings → Account) — the data is then deleted immediately. Alternatively, an informal email to <a href="mailto:orga@chronica-app.com">orga@chronica-app.com</a> is sufficient; we will then delete your health data without further questions. The withdrawal applies to the future; processing carried out up to that point remains lawful.</p>
+    <p>Contact: <a href="mailto:orga@chronica-app.com">orga@chronica-app.com</a></p>
+
+    <h2>7. Right to lodge a complaint</h2>
+    <p>You can lodge a complaint with the competent supervisory authority:</p>
+    <p>
+      Landesbeauftragte für Datenschutz und Informationsfreiheit NRW (LDI NRW)<br/>
+      Postfach 20 04 44, 40102 Düsseldorf, Germany<br/>
+      <a href="https://www.ldi.nrw.de" target="_blank" rel="noopener">www.ldi.nrw.de</a>
+    </p>
+
+    <h2>8. Voluntary use</h2>
+    <p>Using Chronica is voluntary. Health data is only entered on your own initiative. Consent to usage analytics is completely separate from using the app — declining it has no effect on the features available to you.</p>
+
+    <h2>9. No automated decision-making</h2>
+    <p>No automated decision-making takes place (Art. 22 GDPR). The statistics in the app are calculated solely for your personal overview. Usage analytics are only evaluated in aggregated form — no decisions about individuals are made from them and no user profiles are created for advertising purposes.</p>
+
+    <h2>10. Security</h2>
+    <p>All data is transmitted encrypted (HTTPS/TLS). Row Level Security (RLS) ensures that you can only access your own data. Consents are documented with a timestamp and version.</p>
+
+    <h2>11. Not a medical device</h2>
+    <p>Chronica is not an approved medical device and does not replace medical advice, diagnosis or treatment.</p>
+
+    <h2>12. Changes to this privacy policy</h2>
+    <p>In the event of significant changes, we will inform registered users by email and ask again for consent to the processing of health data. The current version can always be found in the app under Settings → Legal. The date of the current version is shown above.</p>
+    <!-- LEGAL BODY END -->
+
+  </div>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <a href="/en" class="logo">
+      <img src="/logo.svg" class="logo-mark" alt="Chronica logo" width="28" height="28" />
+      <span>Chronica</span>
+    </a>
+    <div class="foot-links">
+      <a href="/en/imprint">Imprint</a>
+      <a href="/en/privacy">Privacy</a>
+      <a href="/en/terms">Terms</a>
+      <a href="/en/delete-account">Delete account</a>
+      <a href="mailto:orga@chronica-app.com">Contact</a>
+    </div>
+    <div style="color: var(--text-4);">&copy; 2026 Chronica</div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Delete account &mdash; Chronica</title>
+<meta name="description" content="How to delete your Chronica account and all stored data &mdash; directly in the app or by email, even without the app installed." />
+<link rel="canonical" href="https://www.chronica-app.com/en/delete-account" />
+<link rel="alternate" hreflang="de" href="https://www.chronica-app.com/konto-loeschen" />
+<link rel="alternate" hreflang="en" href="https://www.chronica-app.com/en/delete-account" />
+<link rel="alternate" hreflang="x-default" href="https://www.chronica-app.com/konto-loeschen" />
+<meta name="theme-color" content="#f9fafb" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Chronica" />
+<meta property="og:locale" content="en_GB" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:url" content="https://www.chronica-app.com/en/delete-account" />
+<meta property="og:title" content="Delete account &mdash; Chronica" />
+<meta property="og:image" content="https://www.chronica-app.com/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="/logo.svg" type="image/svg+xml" />
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<style>
+  :root {
+    --bg: #f9fafb;
+    --card: #ffffff;
+    --text: #1f2937;
+    --text-2: #374151;
+    --text-3: #6b7280;
+    --text-4: #9ca3af;
+    --border: #e5e7eb;
+    --border-light: #f3f4f6;
+    --accent: #ef4444;
+    --accent-600: #dc2626;
+    --accent-100: #fee2e2;
+    --accent-50: #fef2f2;
+    --radius-card: 16px;
+    --radius-btn: 12px;
+    --shadow-card: 0 1px 2px rgba(17,24,39,.04), 0 8px 24px rgba(17,24,39,.04);
+    --max: 1200px;
+    --pad: 24px;
+    --font: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, "Segoe UI", Roboto, sans-serif;
+  }
+  html[data-theme="dark"] {
+    --bg: #000000;
+    --card: #111111;
+    --text: #ffffff;
+    --text-2: #e5e7eb;
+    --text-3: #9ca3af;
+    --text-4: #6b7280;
+    --border: #222222;
+    --border-light: #1a1a1a;
+    --accent-50: #1a0808;
+    --accent-100: #2a0d0d;
+    --shadow-card: 0 1px 2px rgba(0,0,0,.5), 0 8px 24px rgba(0,0,0,.3);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--font); -webkit-font-smoothing: antialiased; }
+  body { font-size: 16px; line-height: 1.6; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  img, svg { display: block; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
+  /* Schmalere, zentrierte Spalte für Seitenkopf + Inhalt — Nav und Footer
+     bleiben auf voller Breite, damit sie zum Rest der Website passen. */
+  .wrap-narrow { max-width: 860px; }
+
+  /* NAV */
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    backdrop-filter: saturate(180%) blur(12px);
+    background: color-mix(in oklab, var(--bg) 80%, transparent);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .logo {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-weight: 700; font-size: 17px; letter-spacing: -0.01em;
+    text-decoration: none; color: inherit;
+  }
+  .logo-mark { width: 28px; height: 28px; border-radius: 8px; display: block; }
+  .nav-links { display: flex; gap: 28px; font-size: 14px; color: var(--text-3); }
+  .nav-links a { text-decoration: none; color: var(--text-3); }
+  .nav-links a:hover { color: var(--text); }
+  .nav-cta {
+    display: inline-flex; align-items: center;
+    padding: 9px 16px; border-radius: var(--radius-btn);
+    background: var(--accent); color: white; text-decoration: none;
+    font-size: 14px; font-weight: 600;
+    transition: background 120ms ease;
+  }
+  .nav-cta:hover { background: var(--accent-600); text-decoration: none; }
+  @media (max-width: 760px) { .nav-links { display: none; } }
+
+  /* PAGE HEADER */
+  .page-header {
+    padding: 64px 0 48px;
+    border-bottom: 1px solid var(--border);
+  }
+  .page-header .breadcrumb {
+    font-size: 13px; color: var(--text-3); margin-bottom: 16px;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .page-header .breadcrumb a { color: var(--text-3); text-decoration: none; }
+  .page-header .breadcrumb a:hover { color: var(--text); }
+  .page-header h1 {
+    margin: 0 0 8px;
+    font-size: clamp(28px, 3.5vw, 44px);
+    font-weight: 700; letter-spacing: -0.025em;
+  }
+  .page-header .meta { font-size: 13px; color: var(--text-4); }
+
+  /* CONTENT */
+  .legal-content {
+    padding: 56px 0 96px;
+  }
+  .legal-content h2 {
+    font-size: 20px; font-weight: 700;
+    letter-spacing: -0.015em;
+    margin: 48px 0 12px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+    color: var(--text);
+  }
+  .legal-content h2:first-child { margin-top: 0; border-top: none; padding-top: 0; }
+  .legal-content p {
+    color: var(--text-2); margin: 0 0 14px; font-size: 15px;
+  }
+  .legal-content a { color: var(--accent); }
+  .legal-content strong { color: var(--text); font-weight: 600; }
+
+  /* FOOTER */
+  footer { border-top: 1px solid var(--border); padding: 40px 0 56px; font-size: 13px; color: var(--text-3); }
+  .foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+  .foot-links { display: flex; gap: 20px; flex-wrap: wrap; }
+  .foot-links a { text-decoration: none; color: var(--text-3); }
+  .foot-links a:hover { color: var(--text); }
+
+  /* MOBILE */
+  @media (max-width: 760px) {
+    :root { --pad: 18px; }
+    html, body { overflow-x: hidden; }
+    .page-header { padding: 40px 0 28px; }
+    .legal-content { padding: 32px 0 56px; }
+    .legal-content h2 { margin: 32px 0 10px; }
+    footer { padding: 32px 0 40px; }
+    .foot { flex-direction: column; text-align: center; justify-content: center; gap: 20px; }
+    .foot-links { justify-content: center; gap: 16px 20px; }
+  }
+
+  /* DELETE-PAGE */
+  .lead { font-size: 17px; color: var(--text-2); margin: 0 0 8px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: var(--radius-card); box-shadow: var(--shadow-card);
+    padding: 24px; margin: 0 0 20px;
+  }
+  .card h3 {
+    margin: 0 0 6px; font-size: 17px; font-weight: 700; letter-spacing: -0.015em;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .card .num {
+    flex: 0 0 auto; width: 26px; height: 26px; border-radius: 999px;
+    background: var(--accent-100); color: var(--accent-600);
+    font-size: 13px; font-weight: 700;
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  .card .hint { font-size: 14px; color: var(--text-3); margin: 0 0 16px; }
+  .steps { margin: 0; padding-left: 20px; color: var(--text-2); font-size: 15px; }
+  .steps li { margin: 0 0 8px; }
+  .steps code {
+    font-family: var(--font); font-weight: 600; color: var(--text);
+    background: var(--border-light); border: 1px solid var(--border);
+    border-radius: 6px; padding: 1px 6px; font-size: 14px;
+  }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    padding: 12px 20px; border-radius: var(--radius-btn);
+    background: var(--accent); color: #fff; text-decoration: none;
+    font-size: 15px; font-weight: 600; transition: background 120ms ease;
+  }
+  .btn:hover { background: var(--accent-600); text-decoration: none; }
+  .legal-content a.btn { color: #fff; }
+  .note {
+    background: var(--accent-50); border: 1px solid var(--accent-100);
+    border-radius: var(--radius-card); padding: 18px 20px; margin: 24px 0 0;
+    font-size: 15px; color: var(--text-2);
+  }
+  .note strong { color: var(--text); }
+  .legal-content ul { color: var(--text-2); font-size: 15px; margin: 0 0 14px; padding-left: 20px; }
+  .legal-content ul li { margin: 0 0 6px; }
+  .lang-switch { font-size: 13px; color: var(--text-3); margin-top: 6px; }
+
+  /* Sprachumschalter DE | EN */
+  .nav-right { display: flex; align-items: center; gap: 16px; }
+  .lang { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--text-4); }
+  .lang a { color: var(--text-3); text-decoration: none; }
+  .lang a:hover { color: var(--text); text-decoration: none; }
+  .lang [aria-current] { color: var(--text); font-weight: 600; }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-inner">
+    <a href="/en" class="logo">
+      <img src="/logo.svg" class="logo-mark" alt="Chronica logo" width="28" height="28" />
+      <span>Chronica</span>
+    </a>
+    <div class="nav-links">
+      <a href="/en#features">Features</a>
+      <a href="/en#pricing">Pricing</a>
+      <a href="/en#privacy">Privacy</a>
+    </div>
+    <div class="nav-right">
+      <span class="lang"><a href="/konto-loeschen" hreflang="de" lang="de" aria-label="Deutsch">DE</a><span aria-hidden="true">|</span><span aria-current="true">EN</span></span>
+      <a class="nav-cta" href="/en#download">Get the app</a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap wrap-narrow">
+  <div class="page-header">
+    <div class="breadcrumb">
+      <a href="/en">Chronica</a>
+      <span>&rsaquo;</span>
+      <span>Delete account</span>
+    </div>
+    <h1>Delete your account and data</h1>
+    <div class="meta">App: Chronica &middot; Provider: Emil Kirchhoff &middot; Last updated: September 2026</div>
+  </div>
+
+  <div class="legal-content">
+
+    <p class="lead">You can delete your Chronica account yourself at any time &mdash; either directly in the app or by email if you no longer have the app installed. Both ways delete your account and all data stored with it completely and irreversibly.</p>
+
+    <div class="card">
+      <h3><span class="num">1</span> Delete in the app &mdash; immediately</h3>
+      <p class="hint">The deletion is carried out straight away, with no waiting time and no request to us.</p>
+      <ol class="steps">
+        <li>Open Chronica and go to <code>Settings</code></li>
+        <li>Scroll down to the <code>Account</code> section</li>
+        <li>Tap <code>Delete account</code></li>
+        <li>Type <code>DELETE</code> into the field to confirm</li>
+        <li>Tap <code>Delete account permanently</code></li>
+      </ol>
+      <p class="hint" style="margin: 16px 0 0;">If your access has expired and you land directly on the subscription screen: tap <code>Account</code> there to reach the same delete option.</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="num">2</span> Ask us to delete it by email &mdash; no app needed</h3>
+      <p class="hint">You don&rsquo;t need to reinstall the app for this. We delete without asking further questions.</p>
+      <ul>
+        <li>Write from your account&rsquo;s email address to <a href="mailto:orga@chronica-app.com">orga@chronica-app.com</a></li>
+        <li>Subject: <strong>Delete account</strong></li>
+        <li>If you signed in with Apple or Google, please tell us the email address you used there</li>
+      </ul>
+      <p style="margin: 4px 0 18px; color: var(--text-2); font-size: 15px;">We usually delete your account within a few days, at the latest within 30 days of receiving your request, and confirm the deletion by email.</p>
+      <a class="btn" href="mailto:orga@chronica-app.com?subject=Delete%20account&amp;body=Please%20delete%20my%20Chronica%20account%20and%20all%20associated%20data.%0A%0AAccount%20email%20address%3A%20">Request deletion by email</a>
+    </div>
+
+    <h2>What is deleted</h2>
+    <p>Deleting your account deletes all personal data we have stored about you:</p>
+    <ul>
+      <li>Account and login data (email address, password or Apple/Google link)</li>
+      <li>All daily entries and health data (pain scores, notes, symptoms)</li>
+      <li>Custom categories and settings</li>
+      <li>Recorded medication intakes</li>
+      <li>The log of your consents</li>
+    </ul>
+    <p>Deletion is immediate and irreversible. Your data cannot be restored afterwards &mdash; not even by us.</p>
+
+    <h2>What remains for a short time</h2>
+    <ul>
+      <li><strong>Analytics event data</strong> &mdash; only if you had agreed to usage analytics. This data is stored by Google, is not linked to your name and is deleted there automatically after 14 months at the latest.</li>
+      <li><strong>Purchase receipts</strong> for subscriptions or Lifetime purchases are managed by Apple or Google. We have no access to them; the stores&rsquo; statutory retention periods apply.</li>
+      <li><strong>Server log files of this website</strong> are generated by our host when a page is simply visited and contain no health data.</li>
+    </ul>
+
+    <h2>Cancel your subscription separately</h2>
+    <p>Deleting your account does <strong>not</strong> end an active subscription, because billing is handled by the respective store. Please also cancel the subscription there:</p>
+    <ul>
+      <li>iPhone/iPad: <em>Settings &rarr; Apple ID &rarr; Subscriptions</em></li>
+      <li>Android: <em>Google Play &rarr; Profile &rarr; Payments &amp; subscriptions &rarr; Subscriptions</em></li>
+    </ul>
+
+    <div class="note">
+      <strong>Export first?</strong> If you&rsquo;d like to keep your records or show them to your doctor, create the PDF export in the app before deleting (<em>Stats</em> &rarr; at the very bottom &ldquo;Export report&rdquo;). This is no longer possible after deletion.
+    </div>
+
+    <h2>Questions</h2>
+    <p>If you have questions about deletion or your other rights (access, rectification, data portability), write to us at <a href="mailto:orga@chronica-app.com">orga@chronica-app.com</a>. Details can be found in the <a href="/en/privacy">privacy policy</a>.</p>
+
+  </div>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <a href="/en" class="logo">
+      <img src="/logo.svg" class="logo-mark" alt="Chronica logo" width="28" height="28" />
+      <span>Chronica</span>
+    </a>
+    <div class="foot-links">
+      <a href="/en/imprint">Imprint</a>
+      <a href="/en/privacy">Privacy</a>
+      <a href="/en/terms">Terms</a>
+      <a href="/en/delete-account">Delete account</a>
+      <a href="mailto:orga@chronica-app.com">Contact</a>
+    </div>
+    <div style="color: var(--text-4);">&copy; 2026 Chronica</div>
+  </div>
+</footer>
+
+</body>
+</html>

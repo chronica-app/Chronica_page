@@ -1,23 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.chronica-app.com/</loc>
     <lastmod>2026-09-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.chronica-app.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chronica-app.com/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chronica-app.com/" />
   </url>
   <url>
     <loc>https://www.chronica-app.com/datenschutz</loc>
     <lastmod>2026-09-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.chronica-app.com/datenschutz" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chronica-app.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chronica-app.com/datenschutz" />
   </url>
   <url>
     <loc>https://www.chronica-app.com/agb</loc>
     <lastmod>2026-09-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.chronica-app.com/agb" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chronica-app.com/en/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chronica-app.com/agb" />
   </url>
   <url>
     <loc>https://www.chronica-app.com/impressum</loc>
     <lastmod>2026-09-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.chronica-app.com/impressum" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chronica-app.com/en/imprint" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chronica-app.com/impressum" />
   </url>
   <url>
     <loc>https://www.chronica-app.com/konto-loeschen</loc>
     <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.chronica-app.com/konto-loeschen" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chronica-app.com/en/delete-account" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chronica-app.com/konto-loeschen" />
+  </url>
+  <url>
+    <loc>https://www.chronica-app.com/en</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.chronica-app.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chronica-app.com/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chronica-app.com/" />
+  </url>
+  <url>
+    <loc>https://www.chronica-app.com/en/privacy</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.chronica-app.com/datenschutz" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chronica-app.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chronica-app.com/datenschutz" />
+  </url>
+  <url>
+    <loc>https://www.chronica-app.com/en/terms</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.chronica-app.com/agb" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chronica-app.com/en/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chronica-app.com/agb" />
+  </url>
+  <url>
+    <loc>https://www.chronica-app.com/en/imprint</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.chronica-app.com/impressum" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chronica-app.com/en/imprint" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chronica-app.com/impressum" />
+  </url>
+  <url>
+    <loc>https://www.chronica-app.com/en/delete-account</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.chronica-app.com/konto-loeschen" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chronica-app.com/en/delete-account" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chronica-app.com/konto-loeschen" />
   </url>
 </urlset>

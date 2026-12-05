@@ -6,10 +6,14 @@
 <title>AGB — Chronica</title>
 <meta name="description" content="Allgemeine Geschäftsbedingungen der Schmerztagebuch-App Chronica — Tarife und Nutzungsbedingungen." />
 <link rel="canonical" href="https://www.chronica-app.com/agb" />
+<link rel="alternate" hreflang="de" href="https://www.chronica-app.com/agb" />
+<link rel="alternate" hreflang="en" href="https://www.chronica-app.com/en/terms" />
+<link rel="alternate" hreflang="x-default" href="https://www.chronica-app.com/agb" />
 <meta name="theme-color" content="#f9fafb" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Chronica" />
 <meta property="og:locale" content="de_DE" />
+<meta property="og:locale:alternate" content="en_GB" />
 <meta property="og:url" content="https://www.chronica-app.com/agb" />
 <meta property="og:title" content="AGB — Chronica" />
 <meta property="og:image" content="https://www.chronica-app.com/og-image.png" />
@@ -177,6 +181,13 @@
     .foot { flex-direction: column; text-align: center; justify-content: center; gap: 20px; }
     .foot-links { justify-content: center; gap: 16px 20px; }
   }
+
+  /* Sprachumschalter DE | EN */
+  .nav-right { display: flex; align-items: center; gap: 16px; }
+  .lang { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--text-4); }
+  .lang a { color: var(--text-3); text-decoration: none; }
+  .lang a:hover { color: var(--text); text-decoration: none; }
+  .lang [aria-current] { color: var(--text); font-weight: 600; }
 </style>
 </head>
 <body>
@@ -192,7 +203,10 @@
       <a href="/#preise">Preise</a>
       <a href="/#privacy">Datenschutz</a>
     </div>
-    <a class="nav-cta" href="/#download">App laden</a>
+    <div class="nav-right">
+      <span class="lang"><span aria-current="true">DE</span><span aria-hidden="true">|</span><a href="/en/terms" hreflang="en" lang="en" aria-label="English">EN</a></span>
+      <a class="nav-cta" href="/#download">App laden</a>
+    </div>
   </div>
 </nav>
 

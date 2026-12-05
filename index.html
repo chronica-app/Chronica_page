@@ -6,6 +6,9 @@
 <title>Chronica — Schmerztagebuch-App für Migräne &amp; Endometriose</title>
 <meta name="description" content="Schmerztagebuch-App fürs iPhone: Migräne, Endometriose und Fibromyalgie erfassen, Muster erkennen und als PDF-Bericht zum Arzt mitnehmen. 30 Tage kostenlos." />
 <link rel="canonical" href="https://www.chronica-app.com/" />
+<link rel="alternate" hreflang="de" href="https://www.chronica-app.com/" />
+<link rel="alternate" hreflang="en" href="https://www.chronica-app.com/en" />
+<link rel="alternate" hreflang="x-default" href="https://www.chronica-app.com/" />
 <meta name="theme-color" content="#f9fafb" />
 <link rel="icon" href="logo.svg" type="image/svg+xml" />
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
@@ -15,6 +18,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Chronica" />
 <meta property="og:locale" content="de_DE" />
+<meta property="og:locale:alternate" content="en_GB" />
 <meta property="og:url" content="https://www.chronica-app.com/" />
 <meta property="og:title" content="Chronica — Schmerztagebuch für chronische Krankheiten" />
 <meta property="og:description" content="Migräne, Endometriose und Fibromyalgie erfassen, Muster erkennen und als PDF-Bericht zum Arzt mitnehmen. 30 Tage kostenlos testen." />
@@ -735,6 +739,13 @@
   }
   @media (max-width: 760px) { .gal-item { flex: 0 0 200px; } }
 
+
+  /* Sprachumschalter DE | EN */
+  .nav-right { display: flex; align-items: center; gap: 16px; }
+  .lang { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--text-4); }
+  .lang a { color: var(--text-3); text-decoration: none; }
+  .lang a:hover { color: var(--text); text-decoration: none; }
+  .lang [aria-current] { color: var(--text); font-weight: 600; }
 </style>
 </head>
 <body>
@@ -752,7 +763,10 @@
       <a href="#galerie">Galerie</a>
       <a href="#privacy">Datenschutz</a>
     </div>
-    <a class="nav-cta" href="https://apps.apple.com/de/app/chronica/id6790534539?pt=129156852&amp;ct=website&amp;mt=8">Kostenlos testen</a>
+    <div class="nav-right">
+      <span class="lang"><span aria-current="true">DE</span><span aria-hidden="true">|</span><a href="/en" hreflang="en" lang="en" aria-label="English">EN</a></span>
+      <a class="nav-cta" href="https://apps.apple.com/de/app/chronica/id6790534539?pt=129156852&amp;ct=website&amp;mt=8">Kostenlos testen</a>
+    </div>
   </div>
 </nav>
 
