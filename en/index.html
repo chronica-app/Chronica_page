@@ -746,6 +746,14 @@
   .lang a { color: var(--text-3); text-decoration: none; }
   .lang a:hover { color: var(--text); text-decoration: none; }
   .lang [aria-current] { color: var(--text); font-weight: 600; }
+
+  /* Kopfzeile: Mitte bleibt mittig, Knopf bleibt beim Sprachwechsel gleich breit */
+  @media (min-width: 761px) {
+    .nav-inner { display: grid; grid-template-columns: 1fr auto 1fr; }
+    .nav-right { justify-self: end; }
+    .nav-inner > .logo { justify-self: start; }
+  }
+  .nav-cta { min-width: 152px; justify-content: center; }
 </style>
 </head>
 <body>
