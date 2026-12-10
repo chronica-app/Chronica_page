@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Chronica — Schmerztagebuch-App für Migräne &amp; Endometriose</title>
-<meta name="description" content="Schmerztagebuch-App fürs iPhone: Migräne, Endometriose und Fibromyalgie erfassen, Muster erkennen und als PDF-Bericht zum Arzt mitnehmen. Abo mit 14 Tagen kostenloser Testphase." />
+<meta name="description" content="Schmerztagebuch-App für iPhone und Android: Migräne, Endometriose und Fibromyalgie erfassen, Muster erkennen und als PDF-Bericht zum Arzt mitnehmen. Abo mit 14 Tagen kostenloser Testphase." />
 <link rel="canonical" href="https://www.chronica-app.com/" />
 <link rel="alternate" hreflang="de" href="https://www.chronica-app.com/" />
 <link rel="alternate" hreflang="en" href="https://www.chronica-app.com/en" />
@@ -53,11 +53,14 @@
       "@type": "MobileApplication",
       "name": "Chronica",
       "description": "Schmerztagebuch für chronische Krankheiten wie Migräne, Spannungskopfschmerz, Endometriose, Adenomyose und Fibromyalgie — mit Schmerzkurve, Kalender, Statistik, Medikamenten und PDF-Bericht.",
-      "operatingSystem": "iOS",
+      "operatingSystem": "iOS, Android",
       "applicationCategory": "HealthApplication",
       "inLanguage": "de",
       "url": "https://www.chronica-app.com/",
-      "downloadUrl": "https://apps.apple.com/de/app/chronica/id6790534539",
+      "downloadUrl": [
+        "https://apps.apple.com/de/app/chronica/id6790534539",
+        "https://play.google.com/store/apps/details?id=de.chronicaapp.app&hl=de&referrer=utm_source%3Dwebsite"
+      ],
       "image": "https://www.chronica-app.com/og-image.png",
       "screenshot": "https://www.chronica-app.com/bilder/screenshots/web/01-uebersicht.jpg",
       "publisher": { "@id": "https://www.chronica-app.com/#organization" },
@@ -244,7 +247,7 @@
   }
   .section-eyebrow {
     display: inline-block;
-    font-size: 12px; font-weight: 700; letter-spacing: 0.14em;
+    font-size: 12px; font-weight: 700; letter-spacing: 0.04em;
     text-transform: uppercase; color: var(--accent);
     margin-bottom: 14px;
   }
@@ -516,6 +519,9 @@
     border-top: 1px solid var(--border);
     text-align: center;
   }
+  .store-badges { display: flex; gap: 16px; justify-content: center; align-items: center; margin-top: 28px; flex-wrap: wrap; }
+  .store-badges a { display: inline-flex; line-height: 0; }
+  .store-badges img { height: 52px; width: auto; display: block; }
   .download .cta-wrap { display: flex; gap: 12px; justify-content: center; margin-top: 28px; flex-wrap: wrap; }
 
   /* ---- Footer ---- */
@@ -773,7 +779,7 @@
     </div>
     <div class="nav-right">
       <span class="lang"><span aria-current="true">DE</span><span aria-hidden="true">|</span><a href="/en" hreflang="en" lang="en" aria-label="English">EN</a></span>
-      <a class="nav-cta" href="https://apps.apple.com/de/app/chronica/id6790534539?pt=129156852&amp;ct=website&amp;mt=8">Kostenlos testen</a>
+      <a class="nav-cta" data-store-cta href="#download">Kostenlos testen</a>
     </div>
   </div>
 </nav>
@@ -874,8 +880,8 @@
 <section class="price feat" id="preise">
   <div class="wrap">
     <div class="price-head">
-      <h2 class="section-title">14 Tage kostenlos testen.</h2>
-      <p class="section-lede">Monats- und 6-Monats-Abo starten mit 14 Tagen gratis. Kündigst du nicht spätestens 24 Stunden vor Ende der Testphase im App Store, verlängert sich das Abo automatisch kostenpflichtig. Lifetime ist ein Einmalkauf ohne Testphase. Alle Tarife enthalten den vollen Funktionsumfang.</p>
+      <h2 class="section-title">14 Tage kostenlos testen</h2>
+      <p class="section-lede">Monats- und 6-Monats-Abo starten mit 14 Tagen gratis. Kündigst du nicht spätestens 24 Stunden vor Ende der Testphase im App Store bzw. bei Google Play, verlängert sich das Abo automatisch kostenpflichtig. Lifetime ist ein Einmalkauf ohne Testphase. Alle Tarife enthalten den vollen Funktionsumfang.</p>
     </div>
 
     <div class="price-grid">
@@ -903,7 +909,7 @@
     </div>
 
     <div class="price-cta">
-      <a class="btn btn-primary" href="https://apps.apple.com/de/app/chronica/id6790534539?pt=129156852&amp;ct=website&amp;mt=8">14 Tage kostenlos testen</a>
+      <a class="btn btn-primary" data-store-cta href="#download">14 Tage kostenlos testen</a>
     </div>
 
       </div>
@@ -913,7 +919,7 @@
 <section class="feat" id="privacy">
   <div class="wrap">
     <span class="section-eyebrow">Datenschutz</span>
-    <h2 class="section-title" style="max-width: 22ch;">Deine Schmerzdaten gehören dir.</h2>
+    <h2 class="section-title" style="max-width: 22ch;">Deine Schmerzdaten gehören dir</h2>
 
     <div class="priv-grid">
       <div class="priv-card">
@@ -954,7 +960,7 @@
 <section class="gallery" id="galerie">
   <div class="wrap">
     <span class="section-eyebrow">Galerie</span>
-    <h2 class="section-title">So sieht Chronica aus.</h2>
+    <h2 class="section-title">So sieht Chronica aus</h2>
   </div>
 
   <div class="gal">
@@ -1022,7 +1028,7 @@
       </details>
       <details class="faq-item">
         <summary>Was kostet Chronica?</summary>
-        <div class="a">Das Monats- und das 6-Monats-Abo starten mit einer kostenlosen Testphase von 14 Tagen, sofern der App Store sie für dein Store-Konto anbietet (einmal pro Store-Konto). Kündigst du nicht spätestens 24 Stunden vor Ende der Testphase im App Store, geht sie automatisch in das gewählte kostenpflichtige Abo über: 3,99 € im Monat oder 17,99 € für 6 Monate. Alternativ gibt es Lifetime für einmalig 34,99 € – ohne Abo und ohne Testphase. Jeder Tarif enthält alle Funktionen.</div>
+        <div class="a">Das Monats- und das 6-Monats-Abo starten mit einer kostenlosen Testphase von 14 Tagen, sofern dein Store (App Store oder Google Play) sie für dein Konto anbietet (einmal pro Store-Konto). Kündigst du nicht spätestens 24 Stunden vor Ende der Testphase im App Store bzw. bei Google Play, geht sie automatisch in das gewählte kostenpflichtige Abo über: 3,99 € im Monat oder 17,99 € für 6 Monate. Alternativ gibt es Lifetime für einmalig 34,99 € – ohne Abo und ohne Testphase. Jeder Tarif enthält alle Funktionen.</div>
       </details>
       <details class="faq-item">
         <summary>Wie sicher sind meine Gesundheitsdaten?</summary>
@@ -1048,7 +1054,7 @@
     { "@type": "Question", "name": "Kann ich den Bericht beim Arzt vorzeigen?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Mit einem Tipp erstellst du einen Arztbericht als PDF im A4-Format – mit Kennzahlen, Kalender, Verlaufskurve, Tagesverlauf, Medikamenten und den häufigsten Symptomen. Du kannst ihn per AirDrop, Mail oder Messenger teilen oder ausdrucken. Chronica ersetzt keine ärztliche Beratung." } },
     { "@type": "Question", "name": "Kann ich meine Medikamente dokumentieren?", "acceptedAnswer": { "@type": "Answer", "text": "Ja, getrennt nach Bedarfs- und Dauermedikamenten, jeweils mit Uhrzeit. Die Einnahmen erscheinen direkt in deiner Verlaufskurve. Gängige Wirkstoffe sind schon hinterlegt, eigene kannst du jederzeit ergänzen." } },
     { "@type": "Question", "name": "Zeigt mir Chronica meine Auslöser?", "acceptedAnswer": { "@type": "Answer", "text": "Chronica zählt mit, welche Auslöser und Symptome wie oft dabei waren, und zeigt Muster nach Wochentag und Tageszeit. Was dahintersteckt, besprichst du am besten mit deiner Ärztin oder deinem Arzt." } },
-    { "@type": "Question", "name": "Was kostet Chronica?", "acceptedAnswer": { "@type": "Answer", "text": "Das Monats- und das 6-Monats-Abo starten mit einer kostenlosen Testphase von 14 Tagen, sofern der App Store sie für dein Store-Konto anbietet (einmal pro Store-Konto). Kündigst du nicht spätestens 24 Stunden vor Ende der Testphase im App Store, geht sie automatisch in das gewählte kostenpflichtige Abo über: 3,99 € im Monat oder 17,99 € für 6 Monate. Alternativ gibt es Lifetime für einmalig 34,99 € – ohne Abo und ohne Testphase. Jeder Tarif enthält alle Funktionen." } },
+    { "@type": "Question", "name": "Was kostet Chronica?", "acceptedAnswer": { "@type": "Answer", "text": "Das Monats- und das 6-Monats-Abo starten mit einer kostenlosen Testphase von 14 Tagen, sofern dein Store (App Store oder Google Play) sie für dein Konto anbietet (einmal pro Store-Konto). Kündigst du nicht spätestens 24 Stunden vor Ende der Testphase im App Store bzw. bei Google Play, geht sie automatisch in das gewählte kostenpflichtige Abo über: 3,99 € im Monat oder 17,99 € für 6 Monate. Alternativ gibt es Lifetime für einmalig 34,99 € – ohne Abo und ohne Testphase. Jeder Tarif enthält alle Funktionen." } },
     { "@type": "Question", "name": "Wie sicher sind meine Gesundheitsdaten?", "acceptedAnswer": { "@type": "Answer", "text": "Deine Daten liegen verschlüsselt auf Servern in der EU – niemand außer dir kommt an deine Einträge. Keine Werbung, kein Weiterverkauf. Die Nutzungsstatistik kannst du abschalten und dein Konto samt allen Daten direkt in der App löschen." } },
     { "@type": "Question", "name": "Gibt es Chronica für Android oder iPad?", "acceptedAnswer": { "@type": "Answer", "text": "Chronica gibt es fürs iPhone und für Android (Google Play), auf Deutsch und Englisch. Eine eigene iPad-Version gibt es nicht." } }
   ]
@@ -1059,11 +1065,12 @@
 <section class="download" id="download">
   <div class="wrap">
     <span class="section-eyebrow">Download</span>
-    <h2 class="section-title">Fang heute Abend an.</h2>
-    <div class="cta-wrap">
-      <a class="btn btn-primary" href="https://apps.apple.com/de/app/chronica/id6790534539?pt=129156852&amp;ct=website&amp;mt=8">14 Tage kostenlos testen</a>
+    <h2 class="section-title">Fang heute Abend an</h2>
+    <div class="store-badges">
+      <a href="https://apps.apple.com/de/app/chronica/id6790534539?pt=129156852&amp;ct=website&amp;mt=8" data-store="ios"><img src="/bilder/badges/app-store-de.svg" alt="Laden im App Store" /></a>
+      <a href="https://play.google.com/store/apps/details?id=de.chronicaapp.app&amp;hl=de&amp;referrer=utm_source%3Dwebsite" data-store="android"><img src="/bilder/badges/google-play-de.png" alt="Jetzt bei Google Play" /></a>
     </div>
-    <p class="hero-trust" style="margin-top:16px;">14 Tage gratis im Monats- oder 6-Monats-Abo. Danach kostenpflichtig, wenn du nicht spätestens 24 Stunden vorher im App Store kündigst.</p>
+    <p class="hero-trust" style="margin-top:16px;">14 Tage gratis im Monats- oder 6-Monats-Abo. Danach kostenpflichtig, wenn du nicht spätestens 24 Stunden vorher im App Store bzw. bei Google Play kündigst.</p>
   </div>
 </section>
 
@@ -1168,5 +1175,30 @@
 })();
 </script>
 
+<script>
+  (function () {
+    var APPLE = "https://apps.apple.com/de/app/chronica/id6790534539?pt=129156852&ct=website&mt=8";
+    var PLAY = "https://play.google.com/store/apps/details?id=de.chronicaapp.app&hl=de&referrer=utm_source%3Dwebsite";
+    var ua = navigator.userAgent || "";
+    var isAndroid = /Android/i.test(ua);
+    var isIOS = !isAndroid && (/iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1));
+    document.addEventListener("DOMContentLoaded", function () {
+      var ctas = document.querySelectorAll("[data-store-cta]");
+      for (var i = 0; i < ctas.length; i++) {
+        var a = ctas[i];
+        if (isIOS) { a.href = APPLE; }
+        else if (isAndroid) { a.href = PLAY; }
+        else {
+          a.addEventListener("click", function (e) {
+            var t = document.getElementById("download");
+            if (!t) return;
+            e.preventDefault();
+            t.scrollIntoView({ behavior: "smooth", block: "start" });
+          });
+        }
+      }
+    });
+  })();
+</script>
 </body>
 </html>

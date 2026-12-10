@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Chronica — Pain Diary App for Migraine &amp; Endometriosis</title>
-<meta name="description" content="Pain diary app for iPhone: track migraine, endometriosis and fibromyalgia, spot patterns and take a PDF report to your doctor. Subscription with a free 14-day trial." />
+<meta name="description" content="Pain diary app for iPhone and Android: track migraine, endometriosis and fibromyalgia, spot patterns and take a PDF report to your doctor. Subscription with a free 14-day trial." />
 <link rel="canonical" href="https://www.chronica-app.com/en" />
 <link rel="alternate" hreflang="de" href="https://www.chronica-app.com/" />
 <link rel="alternate" hreflang="en" href="https://www.chronica-app.com/en" />
@@ -53,11 +53,14 @@
       "@type": "MobileApplication",
       "name": "Chronica",
       "description": "Pain diary for chronic conditions such as migraine, tension headache, endometriosis, adenomyosis and fibromyalgia — with pain curve, calendar, stats, medications and PDF report.",
-      "operatingSystem": "iOS",
+      "operatingSystem": "iOS, Android",
       "applicationCategory": "HealthApplication",
       "inLanguage": "en",
       "url": "https://www.chronica-app.com/en",
-      "downloadUrl": "https://apps.apple.com/app/chronica/id6790534539",
+      "downloadUrl": [
+        "https://apps.apple.com/app/chronica/id6790534539",
+        "https://play.google.com/store/apps/details?id=de.chronicaapp.app&hl=en&referrer=utm_source%3Dwebsite"
+      ],
       "image": "https://www.chronica-app.com/og-image.png",
       "screenshot": "https://www.chronica-app.com/bilder/screenshots/web/01-uebersicht.jpg",
       "publisher": { "@id": "https://www.chronica-app.com/#organization" },
@@ -244,7 +247,7 @@
   }
   .section-eyebrow {
     display: inline-block;
-    font-size: 12px; font-weight: 700; letter-spacing: 0.14em;
+    font-size: 12px; font-weight: 700; letter-spacing: 0.04em;
     text-transform: uppercase; color: var(--accent);
     margin-bottom: 14px;
   }
@@ -516,6 +519,9 @@
     border-top: 1px solid var(--border);
     text-align: center;
   }
+  .store-badges { display: flex; gap: 16px; justify-content: center; align-items: center; margin-top: 28px; flex-wrap: wrap; }
+  .store-badges a { display: inline-flex; line-height: 0; }
+  .store-badges img { height: 52px; width: auto; display: block; }
   .download .cta-wrap { display: flex; gap: 12px; justify-content: center; margin-top: 28px; flex-wrap: wrap; }
 
   /* ---- Footer ---- */
@@ -773,7 +779,7 @@
     </div>
     <div class="nav-right">
       <span class="lang"><a href="/" hreflang="de" lang="de" aria-label="Deutsch">DE</a><span aria-hidden="true">|</span><span aria-current="true">EN</span></span>
-      <a class="nav-cta" href="https://apps.apple.com/app/chronica/id6790534539?pt=129156852&amp;ct=website&amp;mt=8">Try it free</a>
+      <a class="nav-cta" data-store-cta href="#download">Try it free</a>
     </div>
   </div>
 </nav>
@@ -874,8 +880,8 @@
 <section class="price feat" id="pricing">
   <div class="wrap">
     <div class="price-head">
-      <h2 class="section-title">Try it free for 14 days.</h2>
-      <p class="section-lede">The monthly and 6-month plans start with 14 days free. Unless you cancel in the App Store at least 24 hours before the trial ends, the subscription renews automatically as a paid subscription. Lifetime is a one-off purchase with no trial. Every plan includes all features.</p>
+      <h2 class="section-title">Try it free for 14 days</h2>
+      <p class="section-lede">The monthly and 6-month plans start with 14 days free. Unless you cancel in the App Store or Google Play at least 24 hours before the trial ends, the subscription renews automatically as a paid subscription. Lifetime is a one-off purchase with no trial. Every plan includes all features.</p>
     </div>
 
     <div class="price-grid">
@@ -903,7 +909,7 @@
     </div>
 
     <div class="price-cta">
-      <a class="btn btn-primary" href="https://apps.apple.com/app/chronica/id6790534539?pt=129156852&amp;ct=website&amp;mt=8">Try free for 14 days</a>
+      <a class="btn btn-primary" data-store-cta href="#download">Try free for 14 days</a>
     </div>
 
       </div>
@@ -913,7 +919,7 @@
 <section class="feat" id="privacy">
   <div class="wrap">
     <span class="section-eyebrow">Privacy</span>
-    <h2 class="section-title" style="max-width: 22ch;">Your pain data belongs to you.</h2>
+    <h2 class="section-title" style="max-width: 22ch;">Your pain data belongs to you</h2>
 
     <div class="priv-grid">
       <div class="priv-card">
@@ -954,7 +960,7 @@
 <section class="gallery" id="gallery">
   <div class="wrap">
     <span class="section-eyebrow">Gallery</span>
-    <h2 class="section-title">This is what Chronica looks like.</h2>
+    <h2 class="section-title">This is what Chronica looks like</h2>
   </div>
 
   <div class="gal">
@@ -1022,7 +1028,7 @@
       </details>
       <details class="faq-item">
         <summary>How much does Chronica cost?</summary>
-        <div class="a">The monthly and the 6-month subscription start with a free 14-day trial, if the App Store offers it for your store account (once per store account). Unless you cancel in the App Store at least 24 hours before the trial ends, it automatically turns into the paid subscription you chose: €3.99 a month or €17.99 for 6 months. Alternatively, Lifetime is a one-off purchase of €34.99 – no subscription and no trial. Every plan includes all features. These are the prices in Germany; the App Store shows the price in your local currency before you buy.</div>
+        <div class="a">The monthly and the 6-month subscription start with a free 14-day trial, if your store (App Store or Google Play) offers it for your account (once per store account). Unless you cancel in the App Store or Google Play at least 24 hours before the trial ends, it automatically turns into the paid subscription you chose: €3.99 a month or €17.99 for 6 months. Alternatively, Lifetime is a one-off purchase of €34.99 – no subscription and no trial. Every plan includes all features. These are the prices in Germany; the store shows the price in your local currency before you buy.</div>
       </details>
       <details class="faq-item">
         <summary>How secure is my health data?</summary>
@@ -1048,7 +1054,7 @@
     { "@type": "Question", "name": "Can I show the report to my doctor?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. With one tap you create a doctor’s report as an A4 PDF – with key figures, calendar, pain curve over time, daily pattern, medications and your most frequent symptoms. You can share it via AirDrop, email or messenger, or print it out. Chronica does not replace medical advice." } },
     { "@type": "Question", "name": "Can I keep track of my medications?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, split into as-needed and daily medications, each with the time you took them. Each intake shows up right in your pain curve over time. Common active ingredients are already included, and you can add your own at any time." } },
     { "@type": "Question", "name": "Does Chronica show me my triggers?", "acceptedAnswer": { "@type": "Answer", "text": "Chronica keeps count of which triggers and symptoms came up and how often, and shows patterns by weekday and time of day. What’s behind them is best discussed with your doctor." } },
-    { "@type": "Question", "name": "How much does Chronica cost?", "acceptedAnswer": { "@type": "Answer", "text": "The monthly and the 6-month subscription start with a free 14-day trial, if the App Store offers it for your store account (once per store account). Unless you cancel in the App Store at least 24 hours before the trial ends, it automatically turns into the paid subscription you chose: €3.99 a month or €17.99 for 6 months. Alternatively, Lifetime is a one-off purchase of €34.99 – no subscription and no trial. Every plan includes all features. These are the prices in Germany; the App Store shows the price in your local currency before you buy." } },
+    { "@type": "Question", "name": "How much does Chronica cost?", "acceptedAnswer": { "@type": "Answer", "text": "The monthly and the 6-month subscription start with a free 14-day trial, if your store (App Store or Google Play) offers it for your account (once per store account). Unless you cancel in the App Store or Google Play at least 24 hours before the trial ends, it automatically turns into the paid subscription you chose: €3.99 a month or €17.99 for 6 months. Alternatively, Lifetime is a one-off purchase of €34.99 – no subscription and no trial. Every plan includes all features. These are the prices in Germany; the store shows the price in your local currency before you buy." } },
     { "@type": "Question", "name": "How secure is my health data?", "acceptedAnswer": { "@type": "Answer", "text": "Your data is stored encrypted on servers in the EU – nobody but you can access your entries. No ads, no reselling. You can switch off usage statistics and delete your account along with all your data directly in the app." } },
     { "@type": "Question", "name": "Is Chronica available for Android or iPad?", "acceptedAnswer": { "@type": "Answer", "text": "Chronica is available for iPhone and Android (Google Play), in German and English. There is no dedicated iPad version." } }
   ]
@@ -1059,11 +1065,12 @@
 <section class="download" id="download">
   <div class="wrap">
     <span class="section-eyebrow">Download</span>
-    <h2 class="section-title">Start tonight.</h2>
-    <div class="cta-wrap">
-      <a class="btn btn-primary" href="https://apps.apple.com/app/chronica/id6790534539?pt=129156852&amp;ct=website&amp;mt=8">Try free for 14 days</a>
+    <h2 class="section-title">Start tonight</h2>
+    <div class="store-badges">
+      <a href="https://apps.apple.com/app/chronica/id6790534539?pt=129156852&amp;ct=website&amp;mt=8" data-store="ios"><img src="/bilder/badges/app-store-en.svg" alt="Download on the App Store" /></a>
+      <a href="https://play.google.com/store/apps/details?id=de.chronicaapp.app&amp;hl=en&amp;referrer=utm_source%3Dwebsite" data-store="android"><img src="/bilder/badges/google-play-en.png" alt="Get it on Google Play" /></a>
     </div>
-    <p class="hero-trust" style="margin-top:16px;">14 days free on the monthly or 6-month plan. After that it’s paid unless you cancel in the App Store at least 24 hours before the trial ends.</p>
+    <p class="hero-trust" style="margin-top:16px;">14 days free on the monthly or 6-month plan. After that it’s paid unless you cancel in the App Store or Google Play at least 24 hours before the trial ends.</p>
   </div>
 </section>
 
@@ -1168,5 +1175,30 @@
 })();
 </script>
 
+<script>
+  (function () {
+    var APPLE = "https://apps.apple.com/app/chronica/id6790534539?pt=129156852&ct=website&mt=8";
+    var PLAY = "https://play.google.com/store/apps/details?id=de.chronicaapp.app&hl=en&referrer=utm_source%3Dwebsite";
+    var ua = navigator.userAgent || "";
+    var isAndroid = /Android/i.test(ua);
+    var isIOS = !isAndroid && (/iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1));
+    document.addEventListener("DOMContentLoaded", function () {
+      var ctas = document.querySelectorAll("[data-store-cta]");
+      for (var i = 0; i < ctas.length; i++) {
+        var a = ctas[i];
+        if (isIOS) { a.href = APPLE; }
+        else if (isAndroid) { a.href = PLAY; }
+        else {
+          a.addEventListener("click", function (e) {
+            var t = document.getElementById("download");
+            if (!t) return;
+            e.preventDefault();
+            t.scrollIntoView({ behavior: "smooth", block: "start" });
+          });
+        }
+      }
+    });
+  })();
+</script>
 </body>
 </html>
